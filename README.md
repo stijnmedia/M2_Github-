@@ -1,8 +1,24 @@
-# Github game
+Conceptschets
+Titel: Peggle Luxury!
 
-dit is mijn geweldige game
+Genre: Physics-based arcade puzzelgame
 
-!(Minecraft)[https://store-images.s-microsoft.com/image/apps.808.14492077886571533.be42f4bd-887b-4430-8ed0-622341b4d2b0.c8274c53-105e-478b-9f4b-41b8088210a3?q=90&w=512&h=768&mode=crop&format=jpg&background=%23FFFFFF]
+Beschrijving
+De speler schiet een bal van boven..
+De bal stuitert tegen pinned ballen.
+Bij elke aanraking klinkt er een cartoony ploimp geluid en loopt de score op.
+Wanneer de bal in een gat (van de 1x, 5x, 10x, 20x) onderaan valt, wordt de beurt afgesloten met de aantal dat je had gekregen, bijvoorbeeld 20x.
+Hoe meer ballen je raakt, hoe voller de xpmeter wordt.
 
-aaaaa bbbb
+Gameplaykern
+Bal
+Targets / bumps: Reguliere ballen die vast zitten
+Score: punten + xpmeter stijgt
+Doel: Krijg genoeg punten om over te gaan, elk level gaat het omhoog. de ene keer is het 1000 punten en het ander 10000.
+Stijl en sfeer
+Kleurrijk, cartoony, pleziervol
 
+Structuur van het level
+Bovenaan: schietplek (de speler richt en vuurt)
+Midden: al de ballen (cirkelvormige)
+Onderaan: ballenmeter (hoeveel je over hebt) en de combo level.
