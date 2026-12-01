@@ -22,3 +22,5 @@ Structuur van het level
 Bovenaan: schietplek (de speler richt en vuurt)
 Midden: al de ballen (cirkelvormige)
 Onderaan: ballenmeter (hoeveel je over hebt) en de combo level.
+
+![UI Peggle game](images/UI-peggle-game.png)
